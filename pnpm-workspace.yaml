@@ -1,0 +1,3 @@
+overrides:
+  "@instantdb/core": "file:///home/drew/programs/instant/client/packages/core"
+  "@instantdb/version": "file:///home/drew/programs/instant/client/packages/version"
